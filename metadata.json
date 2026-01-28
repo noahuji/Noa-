@@ -1,0 +1,7 @@
+{
+  "name": "SocPol Exam Simulator",
+  "description": "סימולטור מבחן אקדמי מתקדם לסוציולוגיה פוליטית הכולל ניתוח עומק, הגדרת מושגים והעברת ביקורת מבוססת AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
